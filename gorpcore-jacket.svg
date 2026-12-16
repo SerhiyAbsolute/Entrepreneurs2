@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 940" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="60" y1="45" x2="690" y2="920" gradientUnits="userSpaceOnUse"><stop stop-color="#E5E0F4"/><stop offset="1" stop-color="#C5BEDF"/></linearGradient>
+    <linearGradient id="shell" x1="250" y1="178" x2="486" y2="791" gradientUnits="userSpaceOnUse"><stop stop-color="#DAF565"/><stop offset=".63" stop-color="#B6D44F"/><stop offset="1" stop-color="#8DAA3A"/></linearGradient>
+    <linearGradient id="sleeve" x1="91" y1="273" x2="671" y2="611" gradientUnits="userSpaceOnUse"><stop stop-color="#323C3C"/><stop offset=".52" stop-color="#4C5A55"/><stop offset="1" stop-color="#263137"/></linearGradient>
+    <filter id="shadow" x="53" y="96" width="654" height="765" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="17"/></filter>
+    <pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".65" fill="#fff" fill-opacity=".16"/></pattern>
+  </defs>
+  <rect width="760" height="940" fill="url(#bg)"/>
+  <circle cx="602" cy="180" r="136" fill="#D8F763" fill-opacity=".68"/>
+  <circle cx="131" cy="778" r="109" fill="#354BD8" fill-opacity=".85"/>
+  <path d="M70 738c109-71 492-83 615-13" stroke="#171811" stroke-opacity=".12" stroke-width="2" stroke-dasharray="5 8"/>
+  <ellipse cx="380" cy="753" rx="245" ry="54" fill="#171811" fill-opacity=".21" filter="url(#shadow)"/>
+  <g transform="rotate(-3 380 465)">
+    <!-- hood -->
+    <path d="m303 183 10-62c21-26 113-26 136 0l11 64-35 47-98-3-24-46Z" fill="#34413C" stroke="#202925" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M338 149c19-20 65-20 84 1l8 24-51 26-51-26 10-25Z" fill="#65756B" stroke="#202925" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M378 183v-31" stroke="#D8F763" stroke-width="5" stroke-linecap="round"/>
+    <!-- body -->
+    <path d="M303 210 246 233c-23 13-38 34-47 60l-78 204c-11 30 3 55 27 67l56 30 47-82-24 177 69 48c42 25 134 25 175-1l62-46-27-180 49 84 57-31c23-14 34-41 22-69l-85-202c-10-25-27-49-49-61l-53-22-20 40c-26 22-78 23-106 0l-18-39Z" fill="url(#shell)" stroke="#29302A" stroke-width="9" stroke-linejoin="round"/>
+    <!-- sleeves -->
+    <path d="m247 237-49 57-78 203c-11 30 3 55 27 67l56 30 79-151 1-129-36-77Z" fill="url(#sleeve)" stroke="#202925" stroke-width="8" stroke-linejoin="round"/>
+    <path d="m510 236 52 59 84 201c12 29 1 54-22 68l-57 31-80-151-2-130 25-78Z" fill="url(#sleeve)" stroke="#202925" stroke-width="8" stroke-linejoin="round"/>
+    <path d="m126 500 78 35-18 40-57-31M648 497l-82 40 19 41 57-33" fill="#222A2B" stroke="#D8F763" stroke-width="7" stroke-linejoin="round"/>
+    <!-- chest panels and pockets -->
+    <path d="m255 313 103 20-8 116-105-18 18-118Z" fill="#D8F763" fill-opacity=".43" stroke="#485144" stroke-width="5" stroke-linejoin="round"/>
+    <path d="m399 333 101-21 18 118-105 19-14-116Z" fill="#789344" fill-opacity=".42" stroke="#485144" stroke-width="5" stroke-linejoin="round"/>
+    <path d="m276 363 64 12M421 375l67-13" stroke="#F7F1DC" stroke-width="5" stroke-linecap="round"/>
+    <path d="m287 430-14 140M470 430l22 153" stroke="#71853C" stroke-width="4" stroke-linecap="round"/>
+    <path d="m297 454 58 8-7 78-59-8 8-78ZM404 462l58-9 12 77-58 10-12-78Z" fill="#3F4940" stroke="#222A26" stroke-width="6" stroke-linejoin="round"/>
+    <path d="m306 465 41 6M416 472l35-5" stroke="#D8F763" stroke-width="4"/>
+    <!-- front zipper and seam details -->
+    <path d="m378 206 4 548" stroke="#272E28" stroke-width="10" stroke-linecap="round"/>
+    <path d="m380 207 1 548" stroke="#F1F0D8" stroke-width="2" stroke-dasharray="9 5"/>
+    <path d="m338 204 40 23 43-24" stroke="#252E2A" stroke-width="7" stroke-linejoin="round"/>
+    <path d="m301 598-2 74M461 591l9 80" stroke="#75854A" stroke-width="4" stroke-linecap="round"/>
+    <rect x="352" y="249" width="56" height="8" rx="4" fill="#323B35"/>
+    <path d="M379 241v18" stroke="#D8F763" stroke-width="4" stroke-linecap="round"/>
+    <path d="m234 319 75 28M525 322l-76 28" stroke="#EEF1D5" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+    <path d="M134 507c16 9 37 19 58 25M625 500c-18 10-37 18-58 25" stroke="#fff" stroke-opacity=".22" stroke-width="4"/>
+    <path d="M252 290h273v450H252z" fill="url(#dots)" opacity=".2"/>
+  </g>
+  <g transform="translate(42 48)">
+    <rect width="128" height="33" rx="16.5" fill="#171811"/>
+    <text x="64" y="21" fill="#fffef9" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" letter-spacing="1.5">CITY / OUTDOOR</text>
+  </g>
+  <g transform="translate(585 815) rotate(9)">
+    <rect width="121" height="49" rx="24.5" fill="#D8F763"/>
+    <text x="60.5" y="21" fill="#171811" text-anchor="middle" font-family="Arial,sans-serif" font-size="9" font-weight="700" letter-spacing="1">GORPCORE</text>
+    <text x="60.5" y="35" fill="#171811" text-anchor="middle" font-family="Arial,sans-serif" font-size="8" letter-spacing=".7">STYLE / 03</text>
+  </g>
+</svg>

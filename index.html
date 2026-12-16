@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f2f0e9">
+  <meta name="description" content="Pick your vibe. We find the vintage gems. Discover curated second-hand mystery boxes from HIDDEN FIT.">
+  <title>HIDDEN FIT — Unbox Your Next Vibe</title>
+  <link rel="icon" href="hidden-fit-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body data-vibe="sport">
+  <div class="announcement-bar">
+    <span>PRE-LOVED FINDS</span><i></i><span>CURATED FOR YOUR VIBE</span><i></i><span>READY FOR A NEW STORY</span>
+  </div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="Hidden Fit home">
+      <img src="hidden-fit-mark.svg" alt="" width="42" height="42">
+      <span class="brand-type">HIDDEN<span>FIT</span><small>UNBOX YOUR NEXT VIBE</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a href="#boxes">The boxes</a><a href="#vibes">Pick your vibe</a><a href="#how">How it works</a><a href="#story">Our story</a>
+    </nav>
+    <button class="bag-button" id="openCart" type="button" aria-label="Open shopping bag">
+      <span>Bag</span><span class="bag-count" id="bagCount">0</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 12H4L5 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero page-gutter">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> THE THRIFT DROP, REIMAGINED</p>
+        <h1>Your next<br>favorite fit is<br><em>hiding in here.</em></h1>
+        <p class="hero-description">Branded second-hand pieces. Your kind of style. A little surprise in every box.</p>
+        <div class="quick-vibe-picker">
+          <p>START WITH YOUR VIBE <span>↘</span></p>
+          <div class="quick-vibe-options" role="group" aria-label="Choose your style">
+            <button type="button" class="quick-vibe-button" data-vibe="Y2K" aria-pressed="false"><i class="dot-y2k"></i> Y2K</button>
+            <button type="button" class="quick-vibe-button selected" data-vibe="Vintage Sport" aria-pressed="true"><i class="dot-sport"></i> Vintage Sport</button>
+            <button type="button" class="quick-vibe-button" data-vibe="Gorpcore" aria-pressed="false"><i class="dot-gorpcore"></i> Gorpcore</button>
+          </div>
+          <div class="quick-vibe-note">YOUR VIBE: <strong id="heroVibeName">VINTAGE SPORT</strong><span id="heroVibeLine">Retro team energy, every day.</span></div>
+        </div>
+        <div class="hero-actions"><a class="button button-dark" href="#boxes">Shop the boxes <span>↗</span></a><a class="text-link" href="#how">How it works <span>↓</span></a></div>
+        <div class="hero-proof"><div class="avatar-stack"><span>H</span><span>F</span><span>✦</span></div><p><strong>One-of-a-kind pieces.</strong><br>Curated, checked, ready to wear.</p></div>
+      </div>
+      <div class="hero-art" aria-label="A HIDDEN FIT mystery box ready to unbox">
+        <div class="hero-image-wrap"><img class="hero-image" src="hidden-fit-box.jpg" alt="A mystery clothing box wrapped and ready to open"><span class="image-sticker">YOUR<br>NEXT<br>FIND <b>✳</b></span></div>
+        <div class="hero-note note-top"><span class="note-icon">✳</span><span>THE GOOD STUFF<br><b>IS STILL OUT THERE</b></span></div>
+        <div class="hero-note note-bottom"><strong>01 / 03</strong><span>Choose your vibe.<br>We’ll find the gems.</span></div>
+        <span class="scribble-star star-one">✳</span><span class="scribble-star star-two">✴</span>
+      </div>
+      <div class="hero-bottomline"><span>VINTAGE, WITH A TWIST</span><span>SCROLL TO UNBOX <b>↓</b></span><span>MADE FOR THE NEXT GENERATION</span></div>
+    </section>
+
+    <section class="ticker" aria-label="HIDDEN FIT highlights"><div class="ticker-track"><span>SECOND-HAND, FIRST CHOICE</span><b>✳</b><span>YOUR STYLE, OUR SURPRISE</span><b>✳</b><span>GOOD FINDS GET A SECOND LIFE</span><b>✳</b><span>SECOND-HAND, FIRST CHOICE</span><b>✳</b><span>YOUR STYLE, OUR SURPRISE</span><b>✳</b><span>GOOD FINDS GET A SECOND LIFE</span><b>✳</b></div></section>
+
+    <section class="section boxes-section page-gutter" id="boxes">
+      <div class="section-heading heading-row"><div><p class="eyebrow">THE MYSTERY, MADE FOR YOU</p><h2>Choose your<br><span>box size.</span></h2></div><p class="section-intro">Every box is a hand-picked mix of second-hand fashion. Pick the number of pieces and the size — the exact finds stay a surprise.</p></div>
+      <div class="product-grid">
+        <article class="product-card product-mini">
+          <div class="product-image"><img src="y2k-look.jpg" alt="Example Y2K outfit with a hoodie and baggy trousers"><span class="product-tag">A LITTLE TREAT</span><button class="heart-button" type="button" aria-label="Save Mini Box"><svg viewBox="0 0 24 24"><path d="M20.8 8.7c0 5.3-8.8 11-8.8 11S3.2 14 3.2 8.7A4.4 4.4 0 0 1 12 6.5a4.4 4.4 0 0 1 8.8 2.2Z"/></svg></button></div>
+          <div class="product-meta"><div><p class="product-kicker">THE MINI</p><h3>Mini Mystery Box</h3></div><strong class="product-price">499 <small>Kč</small></strong></div>
+          <p class="product-copy">2 curated pieces to start your next look.</p>
+          <div class="product-controls"><label class="select-wrap"><span>Clothing size</span><select class="size-select" aria-label="Choose clothing size for Mini Mystery Box"><option>XS</option><option>S</option><option selected>M</option><option>L</option><option>XL</option><option>XXL</option></select></label><button class="add-button" type="button" data-product="Mini Mystery Box" data-price="499">Add to bag <span>+</span></button></div>
+        </article>
+        <article class="product-card product-standard featured-product">
+          <div class="product-image"><img src="vintage-sport.jpg" alt="Example red vintage sports tracksuit set"><span class="product-tag tag-lime">THE MOST LOVED</span><button class="heart-button" type="button" aria-label="Save Standard Box"><svg viewBox="0 0 24 24"><path d="M20.8 8.7c0 5.3-8.8 11-8.8 11S3.2 14 3.2 8.7A4.4 4.4 0 0 1 12 6.5a4.4 4.4 0 0 1 8.8 2.2Z"/></svg></button><span class="floating-spark">✳</span></div>
+          <div class="product-meta"><div><p class="product-kicker">THE STANDARD</p><h3>Standard Mystery Box</h3></div><strong class="product-price">999 <small>Kč</small></strong></div>
+          <p class="product-copy">3–4 branded pieces, plus a little extra.</p>
+          <div class="product-controls"><label class="select-wrap"><span>Clothing size</span><select class="size-select" aria-label="Choose clothing size for Standard Mystery Box"><option>XS</option><option>S</option><option selected>M</option><option>L</option><option>XL</option><option>XXL</option></select></label><button class="add-button" type="button" data-product="Standard Mystery Box" data-price="999">Add to bag <span>+</span></button></div>
+        </article>
+        <article class="product-card product-premium">
+          <div class="product-image product-image-art"><img src="gorpcore-jacket.svg" alt="Illustration of a technical outdoor jacket"><span class="product-tag">THE BIG REVEAL</span><button class="heart-button" type="button" aria-label="Save Premium Box"><svg viewBox="0 0 24 24"><path d="M20.8 8.7c0 5.3-8.8 11-8.8 11S3.2 14 3.2 8.7A4.4 4.4 0 0 1 12 6.5a4.4 4.4 0 0 1 8.8 2.2Z"/></svg></button></div>
+          <div class="product-meta"><div><p class="product-kicker">THE PREMIUM</p><h3>Premium Mystery Box</h3></div><strong class="product-price">1,499 <small>Kč</small></strong></div>
+          <p class="product-copy">4–6 top-tier pieces for a full wardrobe refresh.</p>
+          <div class="product-controls"><label class="select-wrap"><span>Clothing size</span><select class="size-select" aria-label="Choose clothing size for Premium Mystery Box"><option>XS</option><option>S</option><option selected>M</option><option>L</option><option>XL</option><option>XXL</option></select></label><button class="add-button" type="button" data-product="Premium Mystery Box" data-price="1499">Add to bag <span>+</span></button></div>
+        </article>
+      </div>
+      <p class="fine-print">All prices and box details are part of a school project concept. No real orders or payments are processed here.</p>
+    </section>
+
+    <section class="vibe-section page-gutter" id="vibes">
+      <div class="vibe-header"><div><p class="eyebrow eyebrow-light">THE BOX IS A SURPRISE. THE STYLE IS YOURS.</p><h2>What’s your<br><em>kind of vibe?</em></h2></div><p>Choose an aesthetic and we’ll build your box around it. Each drop is different, so no two unboxings are quite the same.</p></div>
+      <div class="vibe-grid" role="group" aria-label="Choose a style vibe">
+        <button class="vibe-card vibe-y2k" type="button" data-vibe="Y2K" aria-pressed="false"><img src="y2k-look.jpg" alt="Y2K inspired hoodie and baggy trousers"><span class="vibe-number">01</span><span class="vibe-label"><b>Y2K</b><small>Playful. Bold. A little nostalgic.</small><i>↗</i></span></button>
+        <button class="vibe-card vibe-sport selected" type="button" data-vibe="Vintage Sport" aria-pressed="true"><img src="vintage-sport.jpg" alt="Red retro sportswear set"><span class="vibe-number">02</span><span class="vibe-label"><b>Vintage Sport</b><small>Retro team energy, every day.</small><i>↗</i></span></button>
+        <button class="vibe-card vibe-gorpcore" type="button" data-vibe="Gorpcore" aria-pressed="false"><img src="gorpcore-jacket.svg" alt="Illustrated gorpcore shell jacket"><span class="vibe-number">03</span><span class="vibe-label"><b>Gorpcore</b><small>Outdoor function meets city style.</small><i>↗</i></span></button>
+      </div>
+      <div class="vibe-footer"><span id="vibeStatus">YOUR VIBE: <b>VINTAGE SPORT</b></span><a href="#boxes" class="light-link">Now pick your box <span>↓</span></a></div>
+    </section>
+
+    <section class="how-section section page-gutter" id="how">
+      <div class="section-heading heading-row"><div><p class="eyebrow">EASY AS ONE, TWO, THREE</p><h2>A good find<br><span>is closer than you think.</span></h2></div><p class="section-intro">We do the digging. You get the good part: the surprise, the fit and the story behind it.</p></div>
+      <div class="steps-grid">
+        <article class="step-card"><span class="step-count">01</span><span class="step-icon icon-box">▧</span><h3>Pick your box</h3><p>Choose Mini, Standard or Premium — then select your clothing size.</p><span class="step-underline"></span></article>
+        <article class="step-card"><span class="step-count">02</span><span class="step-icon icon-hanger">♧</span><h3>We curate your vibe</h3><p>We sort, check and match pre-loved pieces to the style you picked.</p><span class="step-underline"></span></article>
+        <article class="step-card"><span class="step-count">03</span><span class="step-icon icon-spark">✳</span><h3>Unbox something new</h3><p>Your surprise arrives with a fresh story — and a look that feels like you.</p><span class="step-underline"></span></article>
+      </div>
+      <div class="quality-strip"><span class="quality-mark">HF</span><p><b>Good clothes deserve another go.</b> Every piece is checked before it becomes part of a HIDDEN FIT box.</p><span class="quality-stamp">PRE-LOVED<br>✳ RE-LOVED</span></div>
+    </section>
+
+    <section class="story-section page-gutter" id="story">
+      <div class="story-image"><img src="vintage-sport.jpg" alt="A red vintage tracksuit laid out as an example of a HIDDEN FIT find"><span class="story-image-label">A SECOND LIFE<br>LOOKS GOOD ON YOU.</span><span class="story-side-note">CURATED FINDS / EU SOURCING</span></div>
+      <div class="story-copy"><p class="eyebrow">A LITTLE MORE THAN CLOTHES</p><h2>Good style.<br><em>Better stories.</em></h2><p>HIDDEN FIT makes second-hand shopping feel like a treasure hunt. We source branded clothes in bulk, check each piece, sort by style, then turn the best finds into boxes made around you.</p><p>Made for trend-led teens and young adults, roughly 15–30, who want branded fashion at a more affordable price — with a surprise tucked into every order.</p><a href="#business" class="button button-outline">Behind the box <span>↗</span></a><div class="story-signature"><span class="signature-line"></span><span>HIDDEN FIT<br><small>UNBOX YOUR NEXT VIBE</small></span></div></div>
+    </section>
+
+    <section class="business-section page-gutter" id="business">
+      <div class="business-top"><div><p class="eyebrow eyebrow-light">THE IDEA BEHIND THE BOX</p><h2>Small finds.<br><span>Big potential.</span></h2></div><p>Here’s the simple model behind the school project: source second-hand clothes, curate them with care, and make the surprise worth opening.</p></div>
+      <div class="business-stats"><div class="business-stat"><span>01 / STANDARD BOX</span><strong>999 <small>Kč</small></strong><p>Example selling price for 3–4 pieces.</p></div><div class="business-stat stat-highlight"><span>02 / MODEL DIFFERENCE</span><strong>519 <small>Kč</small></strong><p>Estimated per box, before tax, returns and other fees.</p></div><div class="business-stat"><span>03 / START-UP ESTIMATE</span><strong>15,000 <small>Kč</small></strong><p>9,000 sourcing · 2,500 packaging · 3,500 site and launch ads.</p></div></div>
+      <div class="cost-note"><span>HOW A STANDARD BOX ADDS UP</span><span>Clothes 300 Kč + packaging 40 Kč + sorting 60 Kč + ads 80 Kč = <b>480 Kč modeled cost</b></span></div>
+      <div class="future-line"><span>NEXT CHAPTER</span><div><b>Style quiz app</b><i>✳</i><b>Czech creator collabs</b><i>✳</i><b>Central Europe shipping</b></div></div>
+    </section>
+
+    <section class="campaign-section page-gutter" id="campaign">
+      <div class="campaign-copy"><p class="eyebrow">THE NEXT DROP IS ALWAYS A STORY</p><h2>Wear the find.<br><em>Share the reveal.</em></h2><p>Unboxing videos, fresh arrivals and limited seasonal edits are all part of the HIDDEN FIT idea. The best finds don’t stay hidden for long.</p><a class="button button-dark" href="#vibes">Pick your vibe <span>↗</span></a></div>
+      <div class="campaign-poster"><div class="poster-topline"><span>HIDDEN FIT / SOCIAL DROP</span><span>NO. 001</span></div><div class="poster-image"><img src="hidden-fit-box.jpg" alt="Mystery box ready for an unboxing video"><span class="poster-burst">THE<br>UNBOX<br>IS HALF<br>THE FUN ✳</span></div><div class="poster-bottom"><strong>999 Kč</strong><span>3–4 branded pieces.<br>One very good surprise.</span><span class="poster-arrow">↗</span></div></div>
+      <div class="campaign-tag">PACK IT.<br>FILM IT.<br>PASS IT ON.</div>
+    </section>
+
+    <section class="faq-section section page-gutter" id="faq">
+      <div class="section-heading heading-row"><div><p class="eyebrow">GOOD TO KNOW BEFORE YOU UNBOX</p><h2>A few quick<br><span>answers.</span></h2></div><p class="section-intro">The box is a surprise. The important bits are not.</p></div>
+      <div class="faq-list">
+        <details><summary>What will be inside my box?<span>+</span></summary><p>The exact pieces are a surprise, but the box size, clothing size and style are set by you. The number of pieces depends on the box you choose.</p></details>
+        <details><summary>Are the clothes second-hand?<span>+</span></summary><p>Yes. The idea is to source branded second-hand pieces in Europe, then check and sort them before packing.</p></details>
+        <details><summary>Can I choose exact brands or items?<span>+</span></summary><p>Not in a mystery box — that’s part of the fun. Every box is unique, and the brands available can change from drop to drop.</p></details>
+        <details><summary>Can I really place an order here?<span>+</span></summary><p>This is a school project shop concept. The shopping bag is a demo only; it does not take payment or create a real order.</p></details>
+      </div>
+    </section>
+
+    <section class="closing-cta page-gutter"><div class="closing-star">✳</div><p class="eyebrow eyebrow-light">YOUR NEXT LOOK IS OUT THERE</p><h2>Let’s find<br><em>your hidden fit.</em></h2><a href="#boxes" class="button button-lime">Find your box <span>↗</span></a><span class="closing-doodle">HIDDEN<br>IN PLAIN<br>SIGHT.</span></section>
+  </main>
+
+  <footer class="site-footer page-gutter"><div class="footer-main"><a class="brand footer-brand" href="#top"><img src="hidden-fit-mark.svg" alt="" width="42" height="42"><span class="brand-type">HIDDEN<span>FIT</span><small>UNBOX YOUR NEXT VIBE</small></span></a><p>Curated second-hand finds.<br>One surprise at a time.</p><div class="footer-social"><span>FIND YOUR NEXT LOOK</span><a href="#boxes">Shop the boxes ↗</a></div></div><div class="footer-bottom"><span>© HIDDEN FIT · SCHOOL PROJECT CONCEPT</span><a href="#top">BACK TO TOP ↑</a><span>MADE FOR THE NEXT GENERATION</span></div></footer>
+
+  <div class="drawer-scrim" id="drawerScrim"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping bag" aria-hidden="true">
+    <div class="drawer-header"><div><p class="eyebrow">YOUR PICKS</p><h2>Your bag <span id="drawerCount">(0)</span></h2></div><button class="close-button" id="closeCart" type="button" aria-label="Close bag">×</button></div>
+    <div class="cart-items" id="cartItems"><div class="empty-bag"><span>✳</span><h3>Nothing in here.<br>Yet.</h3><p>Your next favourite fit is only a box away.</p><button class="button button-dark" id="continueShopping" type="button">Explore the boxes <span>↗</span></button></div></div>
+    <div class="drawer-footer"><div class="cart-subtotal"><span>Subtotal</span><strong id="cartSubtotal">0 Kč</strong></div><p>Demo bag only. No payment or order will be made.</p><button class="button button-lime checkout-button" id="demoCheckout" type="button">Continue <span>↗</span></button></div>
+  </aside>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
